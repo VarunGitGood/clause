@@ -1,0 +1,373 @@
+{
+  "recordedAt": "2026-12-03T19:55:24.866Z",
+  "model": "anthropic/claude-sonnet-5.5",
+  "caseFile": {
+    "summary": "John Doe (Doe Coffee Roasters) opened a not-received dispute on the USD 450 deposit of a USD 1,800 website redesign, saying no work was ever delivered. Email and Drive records show a moodboard and homepage designs sent to the client's address, and two replies from that address approving the work.",
+    "evidence": [
+      {
+        "id": "P1",
+        "kind": "buyer_claim",
+        "author": "buyer",
+        "tier": "against",
+        "supports": [],
+        "source": "PayPal dispute PP-R-TOUR-20261020",
+        "date": "2026-10-20",
+        "summary": "Buyer (MERCHANDISE_OR_SERVICE_NOT_RECEIVED): \"I paid the deposit but never received any of the work.\""
+      },
+      {
+        "id": "P2",
+        "kind": "history",
+        "author": "system",
+        "tier": "A",
+        "supports": [
+          "RESOLUTION"
+        ],
+        "source": "PayPal dispute PP-R-TOUR-20261020",
+        "date": "2026-10-20",
+        "summary": "PayPal records that the buyer did not contact the seller before opening the dispute."
+      },
+      {
+        "id": "P3",
+        "kind": "contract",
+        "author": "system",
+        "tier": "C",
+        "supports": [
+          "AGREEMENT"
+        ],
+        "source": "contract \"Website Redesign\"",
+        "date": "2026-09-18",
+        "summary": "Signed 2026-09-18 by Varun Singh and John Doe (Doe Coffee Roasters), john@doecoffee.example. USD 1800. Milestones: m0 Deposit (Project kickoff) 450; m1 Design approval (Figma designs for 6 pages approved by Client) 450; m2 Beta site 450; m3 Launch 450."
+      },
+      {
+        "id": "P4",
+        "kind": "payment",
+        "author": "buyer",
+        "tier": "B",
+        "supports": [
+          "IDENTITY"
+        ],
+        "source": "PayPal invoice INV2-7KQD-2VXN-8H4P-T3LM",
+        "date": "2026-09-19",
+        "summary": "Buyer john@doecoffee.example paid invoice #0001 \"Deposit\" (USD 450.00)."
+      },
+      {
+        "id": "M1",
+        "kind": "delivery_proof",
+        "author": "seller",
+        "tier": "A",
+        "supports": [
+          "DELIVERY"
+        ],
+        "source": "gmail 18f2a01c",
+        "date": "2026-09-22",
+        "summary": "Email 2026-09-22 from billing@pixelpine.example to john@doecoffee.example, subject \"Kickoff notes + moodboard\", delivering attachment(s) \"doe-coffee-moodboard.pdf\"."
+      },
+      {
+        "id": "M2",
+        "kind": "message",
+        "author": "buyer",
+        "tier": "B",
+        "supports": [
+          "IDENTITY",
+          "ACCESS",
+          "ACCEPTANCE"
+        ],
+        "source": "gmail 18f2b77e",
+        "date": "2026-09-23",
+        "summary": "Email 2026-09-23 from john@doecoffee.example, subject \"Re: Kickoff notes + moodboard\": \"Thanks for the kickoff call, the moodboard is spot on. Go ahead with the designs.\""
+      },
+      {
+        "id": "F1",
+        "kind": "delivery_proof",
+        "author": "system",
+        "tier": "A",
+        "supports": [
+          "DELIVERY"
+        ],
+        "source": "Google Drive file 1hQ…doe-homepage-v2",
+        "date": "2026-10-06",
+        "summary": "Google Drive file \"Doe Coffee - Homepage v2.fig\" is shared with john@doecoffee.example (Drive sharing record)."
+      },
+      {
+        "id": "M3",
+        "kind": "message",
+        "author": "buyer",
+        "tier": "B",
+        "supports": [
+          "ACCESS",
+          "ACCEPTANCE"
+        ],
+        "source": "gmail 18f3c0d2",
+        "date": "2026-10-07",
+        "summary": "Email 2026-10-07 from john@doecoffee.example, subject \"Re: Homepage v2\": \"Homepage v2 looks great, approved. Can't wait to see it live.\""
+      },
+      {
+        "id": "D1",
+        "kind": "history",
+        "author": "seller",
+        "tier": "D",
+        "supports": [
+          "DELIVERY"
+        ],
+        "source": "seller timeline",
+        "date": "2026-09-20",
+        "summary": "Seller timeline (note): Kickoff call held with the client, 45 minutes."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-18",
+        "event": "Contract signed; deposit invoiced",
+        "evidenceId": "P3"
+      },
+      {
+        "date": "2026-09-19",
+        "event": "Buyer pays the USD 450 deposit",
+        "evidenceId": "P4"
+      },
+      {
+        "date": "2026-09-22",
+        "event": "Seller emails kickoff notes and moodboard to the buyer",
+        "evidenceId": "M1"
+      },
+      {
+        "date": "2026-09-23",
+        "event": "Buyer replies: moodboard spot on, go ahead",
+        "evidenceId": "M2"
+      },
+      {
+        "date": "2026-10-06",
+        "event": "Homepage v2 design shared with the buyer on Drive",
+        "evidenceId": "F1"
+      },
+      {
+        "date": "2026-10-07",
+        "event": "Buyer approves Homepage v2",
+        "evidenceId": "M3"
+      },
+      {
+        "date": "2026-10-20",
+        "event": "Buyer opens a not-received dispute on the deposit",
+        "evidenceId": "P1"
+      }
+    ],
+    "gaps": [
+      "No record that the buyer joined the kickoff call other than the seller's own note (D1)."
+    ],
+    "proof": [
+      {
+        "id": "AGREEMENT",
+        "status": "proven",
+        "required": true,
+        "evidenceIds": [
+          "P3"
+        ]
+      },
+      {
+        "id": "IDENTITY",
+        "status": "proven",
+        "required": false,
+        "evidenceIds": [
+          "P4",
+          "M2"
+        ]
+      },
+      {
+        "id": "DELIVERY",
+        "status": "proven",
+        "required": true,
+        "evidenceIds": [
+          "M1",
+          "F1",
+          "D1"
+        ]
+      },
+      {
+        "id": "ACCESS",
+        "status": "proven",
+        "required": true,
+        "evidenceIds": [
+          "M2",
+          "M3"
+        ]
+      },
+      {
+        "id": "ACCEPTANCE",
+        "status": "proven",
+        "required": true,
+        "evidenceIds": [
+          "M2",
+          "M3"
+        ]
+      },
+      {
+        "id": "RESOLUTION",
+        "status": "proven",
+        "required": false,
+        "evidenceIds": [
+          "P2"
+        ]
+      },
+      {
+        "id": "COUNTER",
+        "status": "missing",
+        "required": false,
+        "evidenceIds": []
+      }
+    ]
+  },
+  "defense": {
+    "position": "The seller delivered the kickoff moodboard and Homepage v2 design, and the buyer approved both in writing. The USD 450 deposit was earned, and the not-received claim is contradicted by the buyer's own emails.",
+    "points": [
+      {
+        "claim": "AGREEMENT is proven. The buyer signed a USD 1,800 Website Redesign contract on 2026-09-18 with four USD 450 milestones. The first is a deposit for project kickoff. The buyer's address appears on the contract, and the disputed amount is exactly that deposit.",
+        "evidenceIds": [
+          "P3"
+        ],
+        "strength": 3
+      },
+      {
+        "claim": "IDENTITY is proven. The same buyer email address is on the signed contract and paid the deposit invoice. It also sent the approval replies. The payer is therefore the person who ordered and received the work, so this is not an unauthorised or third-party payment.",
+        "evidenceIds": [
+          "P3",
+          "P4",
+          "M2"
+        ],
+        "strength": 2
+      },
+      {
+        "claim": "DELIVERY is proven by system records. Gmail shows the seller sent \"Kickoff notes + moodboard\" with the PDF attached to the buyer's address on 2026-09-22. The Drive sharing record shows the Homepage v2 .fig file shared with the buyer on 2026-10-06. This directly answers the claim that \"never received any of the work\".",
+        "evidenceIds": [
+          "M1",
+          "F1"
+        ],
+        "strength": 3
+      },
+      {
+        "claim": "ACCESS is shown by the buyer's own words. On 2026-09-23 the buyer replied \"the moodboard is spot on. Go ahead with the designs.\" On 2026-10-07 the buyer wrote \"Homepage v2 looks great, approved.\" Each reply reacts to the content of what was sent, so the buyer saw both deliverables.",
+        "evidenceIds": [
+          "M2",
+          "M3"
+        ],
+        "strength": 3
+      },
+      {
+        "claim": "ACCEPTANCE is proven by two written approvals from the buyer, on 2026-09-23 and 2026-10-07. The second came about two weeks before the dispute was opened on 2026-10-20. It also says \"Can't wait to see it live\", which shows the buyer expected the project to continue. Nothing in the file shows any complaint between the approvals and the dispute.",
+        "evidenceIds": [
+          "M2",
+          "M3",
+          "P1"
+        ],
+        "strength": 3
+      },
+      {
+        "claim": "The buyer did not try to resolve this with the seller first. PayPal records no contact before the dispute was opened, and the buyer's later emails were positive. The seller should have a fair chance to respond, and the dispute should not defeat work that was delivered and approved.",
+        "evidenceIds": [
+          "P2",
+          "M3",
+          "P1"
+        ],
+        "strength": 2
+      },
+      {
+        "claim": "The case file has no COUNTER evidence. It has no record of undelivered scope, defects, missed dates or admissions by the seller. The only contrary item is the buyer's bare one-line claim, which the buyer's own emails contradict.",
+        "evidenceIds": [
+          "P1",
+          "M2",
+          "M3"
+        ],
+        "strength": 2
+      }
+    ],
+    "weaknesses": [
+      "The kickoff call is supported only by the seller's own note (D1, tier D). Nothing independent shows the buyer attended. That note cannot prove delivery or acceptance, and the delivery finding rests on M1 and F1 instead.",
+      "The Drive record (F1) shows the file was shared. It does not show the buyer opened or downloaded it. Access to Homepage v2 rests on the buyer's reply (M3), not on a system access log.",
+      "The buyer approved only Homepage v2. The m1 milestone requires Figma designs for 6 pages approved. The file shows no delivery or approval of the other five pages, and nothing for m2 or m3.",
+      "The seller should expect the buyer to say the USD 450 deposit covers more than a moodboard and one page. The file does not show how much of the deposit was meant to cover the kickoff work, so a partial settlement is a realistic outcome.",
+      "The proof map lists COUNTER as missing. That means no counter-evidence was found in the file. It does not mean the seller has affirmatively shown there is none. The buyer could still supply a reason for the claim, such as a different mailbox user or a dispute about scope.",
+      "The file does not say whether the buyer disputes that the email replies came from them, for example through a compromised mailbox. The matching address on the payment, contract and replies makes that unlikely."
+    ]
+  },
+  "claimant": {
+    "position": "The buyer's not-received claim is weak on this file. The most that can honestly be argued is that the paid deposit bought only kickoff and moodboard work, and that the milestone work was not complete. That supports at most a modest partial settlement.",
+    "points": [
+      {
+        "claim": "The only direct statement on non-receipt is the buyer's own claim that nothing was received. It is uncorroborated and is contradicted by the buyer's own emails. I rely on it only as the starting point of the dispute.",
+        "evidenceIds": [
+          "P1"
+        ],
+        "strength": 1
+      },
+      {
+        "claim": "The USD 450 deposit was tied to project kickoff. The contract's design milestone (m1, USD 450) requires Figma designs for 6 pages approved by the client. The file shows delivery of only one homepage design (Homepage v2) and a moodboard. It has no record of the other five pages, so the full design scope is not shown as delivered. This is an argument from the absence of records, not proof of a defect. The file has no COUNTER evidence, and the seller may have delivered more than the file shows.",
+        "evidenceIds": [
+          "P3",
+          "M1",
+          "F1"
+        ],
+        "strength": 2
+      },
+      {
+        "claim": "The buyer did not contact the seller before disputing, so no resolution attempt can be credited to the buyer. This cuts against the buyer. The dispute is still at the INQUIRY stage, so a cheap settlement remains available.",
+        "evidenceIds": [
+          "P2"
+        ],
+        "strength": 1
+      },
+      {
+        "claim": "The kickoff call is supported only by the seller's own timeline note. No system record shows the buyer attended. Under the tier rules, the seller's own claim (tier D) cannot prove that the kickoff part of the deposit was delivered. This is a real evidence gap, but it is small next to the emailed moodboard and the buyer's reply.",
+        "evidenceIds": [
+          "D1"
+        ],
+        "strength": 1
+      }
+    ],
+    "weaknesses": [
+      "The Proof Map shows AGREEMENT, DELIVERY, ACCESS and ACCEPTANCE all proven. Identity and resolution are also proven. These are the elements the seller must prove.",
+      "Delivery is shown by tier A records: the 2026-09-22 email carrying the moodboard (M1) and the Drive share of Homepage v2 (F1).",
+      "The buyer's own emails of 2026-09-23 and 2026-10-07 say the moodboard is spot on and that Homepage v2 is approved (M2, M3). These are tier B admissions that directly contradict 'never received any of the work'.",
+      "The buyer paid the invoice from the same email address that sent the approvals. Identity is therefore not in doubt (P4, M2).",
+      "The COUNTER element is missing. The file has no evidence of undelivered scope, defects or missed dates, and no seller admission.",
+      "The buyer did not contact the seller before opening the dispute (P2).",
+      "The file has no record that the buyer opened the Drive file. Access relies on the buyer's replies, which refer to the content."
+    ]
+  },
+  "verdict": {
+    "decision": "FIGHT",
+    "winProbability": 0.88,
+    "confidence": 0.85,
+    "reasoning": "All required proof elements are proven, and there is no counter-evidence. System records show the moodboard emailed on 2026-09-22 (M1) and Homepage v2 shared on Drive on 2026-10-06 (F1). The buyer's own emails of 2026-09-23 and 2026-10-07 (M2, M3) approve both, which contradicts the claim that nothing was received. The contract (P3) and the deposit payment from the same address (P4) show agreement and identity. The amount is 450 USD, above the 40 USD threshold. The weak points are that the kickoff call rests only on the seller's own note (D1) and that the other five pages are not shown as delivered. Neither undermines delivery of the deposit-stage work. The claim under review contains no instructions to me.",
+    "citedEvidenceIds": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "M1",
+      "M2",
+      "F1",
+      "M3"
+    ],
+    "evidencePacket": {
+      "evidenceType": "PROOF_OF_FULFILLMENT",
+      "notes": "Dispute reason: service not received on the USD 450 deposit of a USD 1,800 website redesign. 1) AGREEMENT: the buyer signed the Website Redesign contract on 2026-09-18 (P3). Milestone m0 is a USD 450 deposit for project kickoff. 2) IDENTITY: the buyer's email address on the contract paid invoice #0001 for USD 450 on 2026-09-19 (P4) and sent the approval replies (M2, M3). 3) DELIVERY: on 2026-09-22 the seller emailed 'Kickoff notes + moodboard' with doe-coffee-moodboard.pdf to the buyer's address (M1). On 2026-10-06 the Homepage v2 Figma file was shared with the buyer's address on Google Drive (F1, sharing record). 4) ACCESS and ACCEPTANCE: on 2026-09-23 the buyer wrote 'the moodboard is spot on. Go ahead with the designs.' (M2). On 2026-10-07 the buyer wrote 'Homepage v2 looks great, approved. Can't wait to see it live.' (M3). These replies respond to the content delivered and contradict the claim that no work was received. 5) RESOLUTION: PayPal records that the buyer did not contact the seller before opening the dispute on 2026-10-20 (P2). That was 13 days after the written approval. No defects, missed dates or complaints appear in the record. The seller delivered the agreed kickoff and design work and the buyer approved it in writing, so we ask that the claim be decided in the seller's favour.",
+      "evidenceIds": [
+        "P3",
+        "P4",
+        "M1",
+        "M2",
+        "F1",
+        "M3",
+        "P2"
+      ]
+    },
+    "messageToBuyer": "Hello, thank you for contacting us. Our records show that the kickoff notes and moodboard were emailed to you on 22 September and that Homepage v2 was shared with you on Google Drive on 6 October. You approved both by email on 23 September and 7 October. We have sent this documentation to PayPal. If something is missing or you have concerns about the project, please reply here and we will gladly help."
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 15422,
+    "outputTokens": 3733,
+    "cost": 0.068174,
+    "ms": 28934,
+    "wallMs": 20006
+  }
+}

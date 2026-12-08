@@ -1,0 +1,377 @@
+{
+ "project": {
+  "id": "doe-coffee",
+  "clientEmails": [
+   "jane@doecoffee.example"
+  ],
+  "gmailScope": "client",
+  "calendar": true,
+  "clientGithub": [
+   "client-2"
+  ]
+ },
+ "contract": {
+  "title": "Doe Coffee site",
+  "currency": "USD",
+  "freelancer": {
+   "name": "Sam jane-doecoffee",
+   "email": "you@jane-doecoffee.example"
+  },
+  "client": {
+   "name": "Jane Doe",
+   "email": "jane@doecoffee.example",
+   "company": "Doe Coffee"
+  },
+  "totalPrice": 4000,
+  "milestones": [
+   {
+    "id": "m1",
+    "name": "Design",
+    "deliverable": "Homepage and mobile designs in Figma",
+    "amount": 1200,
+    "trigger": "on_delivery",
+    "dueDate": "2026-11-12",
+    "netDays": 7
+   },
+   {
+    "id": "m2",
+    "name": "Landing page and store",
+    "deliverable": "Landing page and online store, merged to main",
+    "amount": 1800,
+    "trigger": "on_delivery",
+    "dueDate": "2026-11-26",
+    "netDays": 7
+   },
+   {
+    "id": "m3",
+    "name": "Launch",
+    "deliverable": "Production launch and a handover call",
+    "amount": 1000,
+    "trigger": "on_delivery",
+    "dueDate": "2026-12-10",
+    "netDays": 7
+   }
+  ],
+  "lateFee": {
+   "pctPerMonth": 1.5,
+   "graceDays": 7
+  },
+  "scope": {
+   "deliverables": [
+    "Homepage and mobile designs",
+    "Landing page and online store",
+    "Production launch and handover"
+   ],
+   "outOfScope": [
+    "Product photography",
+    "Copywriting"
+   ]
+  },
+  "changeOrderRate": 90,
+  "repo": "jane-doecoffee/doe-coffee-site",
+  "signedAt": "2026-11-02"
+ },
+ "milestones": [
+  {
+   "id": "m1",
+   "invoice_id": "INV2-DEMO-0001",
+   "status": "paid",
+   "delivered_at": "2026-12-07 11:08:49",
+   "proof_url": null,
+   "state": "open",
+   "state_ref": null
+  },
+  {
+   "id": "m2",
+   "invoice_id": "INV2-DEMO-0002",
+   "status": "drafted",
+   "delivered_at": null,
+   "proof_url": null,
+   "state": "open",
+   "state_ref": null
+  },
+  {
+   "id": "m3",
+   "invoice_id": "INV2-DEMO-0003",
+   "status": "drafted",
+   "delivered_at": null,
+   "proof_url": null,
+   "state": "open",
+   "state_ref": null
+  }
+ ],
+ "timeline": [
+  {
+   "id": 1,
+   "at": "2026-12-07 11:08:48",
+   "kind": "invoice_drafted",
+   "summary": "Drafted invoice for \"Design\" (USD 1200.00)",
+   "ref": "INV2-DEMO-0001"
+  },
+  {
+   "id": 2,
+   "at": "2026-12-07 11:08:48",
+   "kind": "invoice_drafted",
+   "summary": "Drafted invoice for \"Landing page and store\" (USD 1800.00)",
+   "ref": "INV2-DEMO-0002"
+  },
+  {
+   "id": 3,
+   "at": "2026-12-07 11:08:48",
+   "kind": "invoice_drafted",
+   "summary": "Drafted invoice for \"Launch\" (USD 1000.00)",
+   "ref": "INV2-DEMO-0003"
+  },
+  {
+   "id": 4,
+   "at": "2026-12-07 11:08:48",
+   "kind": "signed",
+   "summary": "Contract \"Doe Coffee site\" signed 2026-11-02 by Jane Doe",
+   "ref": null
+  },
+  {
+   "id": 5,
+   "at": "2026-12-07 11:08:49",
+   "kind": "delivered",
+   "summary": "Delivered \"Design\": Homepage and mobile designs in Figma",
+   "ref": null
+  },
+  {
+   "id": 6,
+   "at": "2026-12-07 11:08:49",
+   "kind": "invoice_sent",
+   "summary": "Invoice sent for \"Design\"",
+   "ref": "INV2-DEMO-0001"
+  },
+  {
+   "id": 7,
+   "at": "2026-12-07 11:08:49",
+   "kind": "paid",
+   "summary": "Client paid invoice for milestone m1 (1200.00)",
+   "ref": "INV2-DEMO-0001"
+  }
+ ],
+ "snapshots": [
+  {
+   "id": 1,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "gmail",
+   "kind": "email",
+   "ref": "demo-mail-1",
+   "raw": "{\"id\":\"demo-mail-1\",\"from\":\"you@jane-doecoffee.example\",\"to\":[\"jane@doecoffee.example\"],\"date\":\"2026-11-02T10:00:00Z\",\"subject\":\"Doe Coffee site: signed statement of work\",\"body\":\"Hi Jane, attached is the signed statement of work for the Doe Coffee site. Three milestones: Design, Landing page and\\nstore, Launch. I will deliver the code in jane-doecoffee/doe-coffee-site and have invited you as a collaborator.\\nSam\",\"attachments\":[\"doe-coffee-sow-signed.pdf\"]}",
+   "fetched_at": "2026-12-07T11:08:49.285Z",
+   "sha256": "9a501e818f43fa9c26ffc1a4b79e940ae6bee1e5693f1fa3fe1b5cd47f720675",
+   "prev_hash": "",
+   "hash": "1183e77ab5e71032688f301aa5e1b25943a2c7c9971dc4a12716af8e8b69025f"
+  },
+  {
+   "id": 2,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "gmail",
+   "kind": "email",
+   "ref": "demo-mail-2",
+   "raw": "{\"id\":\"demo-mail-2\",\"from\":\"you@jane-doecoffee.example\",\"to\":[\"jane@doecoffee.example\"],\"date\":\"2026-11-10T09:30:00Z\",\"subject\":\"M1 Design: homepage and mobile designs for review\",\"body\":\"Hi Jane, the homepage and mobile designs are attached and in the Figma file. Merged as PR #1 in the repo too.\\nSam\",\"attachments\":[\"doe-coffee-homepage.png\",\"doe-coffee-mobile.png\"]}",
+   "fetched_at": "2026-12-07T11:08:49.285Z",
+   "sha256": "3eb409c83c7c514732a68938b83fbfdf0058cc21e5e6bfedee56c31df78131a2",
+   "prev_hash": "1183e77ab5e71032688f301aa5e1b25943a2c7c9971dc4a12716af8e8b69025f",
+   "hash": "3e51faddeb46a6266ea31043989c7b35483915262072d49d72fd3b3a471f8d0c"
+  },
+  {
+   "id": 3,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "gmail",
+   "kind": "email",
+   "ref": "demo-mail-3",
+   "raw": "{\"id\":\"demo-mail-3\",\"from\":\"jane@doecoffee.example\",\"to\":[\"you@jane-doecoffee.example\"],\"date\":\"2026-11-11T16:05:00Z\",\"subject\":\"Re: M1 Design: homepage and mobile designs for review\",\"body\":\"Approved! Love the colours and the menu layout. Go ahead with the build.\\nJane\",\"attachments\":[]}",
+   "fetched_at": "2026-12-07T11:08:49.286Z",
+   "sha256": "76cf353b2812b0c00bb83234af486a2de5bc43fc7a97197916edd13476d28301",
+   "prev_hash": "3e51faddeb46a6266ea31043989c7b35483915262072d49d72fd3b3a471f8d0c",
+   "hash": "1f62891bf62505526f50d90487a99fa1ec6dd3ee3321c5ac277ba4b7f652b425"
+  },
+  {
+   "id": 4,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "gmail",
+   "kind": "email",
+   "ref": "demo-mail-4",
+   "raw": "{\"id\":\"demo-mail-4\",\"from\":\"jane@doecoffee.example\",\"to\":[\"you@jane-doecoffee.example\"],\"date\":\"2026-11-14T08:20:00Z\",\"subject\":\"Opening hours for the footer\",\"body\":\"Quick one: our opening hours are 7am to 4pm, Monday to Saturday. Can those go in the footer?\\nJane\",\"attachments\":[]}",
+   "fetched_at": "2026-12-07T11:08:49.286Z",
+   "sha256": "1fb6ede8d8c4e60225e6400beb48f1f78027c9b262a7031e08e1ecb28bb372ab",
+   "prev_hash": "1f62891bf62505526f50d90487a99fa1ec6dd3ee3321c5ac277ba4b7f652b425",
+   "hash": "1f46d9c33400a334bb5da66a46a139d222492cb34994a66b18aca73a9416e68e"
+  },
+  {
+   "id": 5,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "calendar",
+   "kind": "event",
+   "ref": "demo-event-1",
+   "raw": "{\"id\":\"demo-event-1\",\"title\":\"Doe Coffee kickoff\",\"start\":\"2026-11-03T15:00:00Z\",\"end\":\"2026-11-03T15:30:00Z\",\"organizer\":\"you@jane-doecoffee.example\",\"attendees\":[{\"email\":\"you@jane-doecoffee.example\",\"response\":\"accepted\"},{\"email\":\"jane@doecoffee.example\",\"response\":\"accepted\"}],\"created\":\"2026-11-02T10:05:00Z\",\"updated\":\"2026-11-02T12:00:00Z\",\"link\":\"https://calendar.example/event/1\",\"attachments\":[],\"notes\":\"Agree the three milestones and the repo access for Jane.\"}",
+   "fetched_at": "2026-12-07T11:08:49.286Z",
+   "sha256": "fbec76d3777eb5c570dfffb48cb717671047a5279f1fede3538e1ecc8e2ad0d7",
+   "prev_hash": "1f46d9c33400a334bb5da66a46a139d222492cb34994a66b18aca73a9416e68e",
+   "hash": "ebe72b5e9695f116e156be9a4e4285cd5e3c20e72023be307233990940f7245b"
+  },
+  {
+   "id": 6,
+   "project_id": "doe-coffee",
+   "milestone_id": "m2",
+   "source": "github",
+   "kind": "pull_request",
+   "ref": "#2",
+   "raw": "{\"number\":2,\"title\":\"M2 Landing page and store\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/pull/2\",\"state\":\"open\",\"draft\":false,\"user\":\"jane-doecoffee\",\"author_association\":\"OWNER\",\"labels\":[\"M2 · Landing page and store\"],\"created_at\":\"2026-11-18T10:00:00Z\",\"closed_at\":null,\"merged_at\":null,\"merged_by\":null,\"reviews\":[],\"merge_commit_sha\":null,\"in_history\":null,\"reverted\":null}",
+   "fetched_at": "2026-12-07T11:08:49.948Z",
+   "sha256": "83384da7040c5813862efdb451baf70cffca245fb6049c04ef3f2579778eb0f7",
+   "prev_hash": "ebe72b5e9695f116e156be9a4e4285cd5e3c20e72023be307233990940f7245b",
+   "hash": "50bed30dda4f204cf3c63e978afd6011a100263cbc3f178829f9462e7a438495"
+  },
+  {
+   "id": 7,
+   "project_id": "doe-coffee",
+   "milestone_id": "m1",
+   "source": "github",
+   "kind": "pull_request",
+   "ref": "#1",
+   "raw": "{\"number\":1,\"title\":\"M1 Design: homepage and mobile\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/pull/1\",\"state\":\"closed\",\"draft\":false,\"user\":\"jane-doecoffee\",\"author_association\":\"OWNER\",\"labels\":[\"M1 · Design\"],\"created_at\":\"2026-11-08T10:00:00Z\",\"closed_at\":\"2026-11-10T09:00:00Z\",\"merged_at\":\"2026-11-10T09:00:00Z\",\"merged_by\":\"jane-doecoffee\",\"reviews\":[{\"user\":\"client-2\",\"state\":\"APPROVED\",\"author_association\":\"COLLABORATOR\",\"submitted_at\":\"2026-11-11T16:00:00Z\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/pull/1#review-1\"}],\"merge_commit_sha\":\"d4e5f6a\",\"in_history\":true,\"reverted\":null}",
+   "fetched_at": "2026-12-07T11:08:49.948Z",
+   "sha256": "46b029f10cd411384ae290ae42a0bf523f7a863b9a4d60fae8c018ab3a6db6e8",
+   "prev_hash": "50bed30dda4f204cf3c63e978afd6011a100263cbc3f178829f9462e7a438495",
+   "hash": "ed04753b12bcf694f46ed7b8fa9cda776480ac208306b26e315411f7420b12be"
+  },
+  {
+   "id": 8,
+   "project_id": "doe-coffee",
+   "milestone_id": "m1",
+   "source": "github",
+   "kind": "release",
+   "ref": "v0.1.0",
+   "raw": "{\"tag_name\":\"v0.1.0\",\"name\":\"Design\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/releases/tag/v0.1.0\",\"published_at\":\"2026-11-10T09:05:00Z\",\"prerelease\":false,\"author\":\"jane-doecoffee\"}",
+   "fetched_at": "2026-12-07T11:08:49.948Z",
+   "sha256": "d34d365c90a31df6bd0635e10df8bb8a2de7da6e8e825a04fce6ae31d5bd3140",
+   "prev_hash": "ed04753b12bcf694f46ed7b8fa9cda776480ac208306b26e315411f7420b12be",
+   "hash": "ceebbbc63f67718d4c49a998fe1e44ad3e21792ba583482bbec35528f215731e"
+  },
+  {
+   "id": 9,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "github",
+   "kind": "repo",
+   "ref": "repo",
+   "raw": "{\"repo\":\"jane-doecoffee/doe-coffee-site\",\"private\":true,\"owner\":\"jane-doecoffee\",\"seller\":\"jane-doecoffee\",\"clientActors\":[\"client-2\"],\"collaborators\":[\"client-2\"],\"clientCanAccess\":true,\"clientAccessSince\":\"2026-12-07T11:08:49.948Z\",\"clientAccessLostAt\":null}",
+   "fetched_at": "2026-12-07T11:08:49.948Z",
+   "sha256": "ecf606437ff6e789e52367c36efcfccecdb18d3d32c5792f5e8b65c44f0c8296",
+   "prev_hash": "ceebbbc63f67718d4c49a998fe1e44ad3e21792ba583482bbec35528f215731e",
+   "hash": "683d62a343a3e38b74dea531cda6f61747cb74667233b3a71ba82cc772f7650d"
+  },
+  {
+   "id": 10,
+   "project_id": "doe-coffee",
+   "milestone_id": "m2",
+   "source": "github",
+   "kind": "pull_request",
+   "ref": "#2",
+   "raw": "{\"number\":2,\"title\":\"M2 Landing page and store\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/pull/2\",\"state\":\"closed\",\"draft\":false,\"user\":\"jane-doecoffee\",\"author_association\":\"OWNER\",\"labels\":[\"M2 · Landing page and store\"],\"created_at\":\"2026-11-18T10:00:00Z\",\"closed_at\":\"2026-11-25T10:30:00Z\",\"merged_at\":\"2026-11-25T10:30:00Z\",\"merged_by\":\"jane-doecoffee\",\"reviews\":[],\"merge_commit_sha\":\"e7f8a9b\",\"in_history\":true,\"reverted\":null}",
+   "fetched_at": "2026-12-07T11:08:50.024Z",
+   "sha256": "8e24d2d9a8e646a5a4e810a16fec1bf9cba57be4434825c227d8ddb7cec55997",
+   "prev_hash": "683d62a343a3e38b74dea531cda6f61747cb74667233b3a71ba82cc772f7650d",
+   "hash": "ac3d6f381ca16d56079f4a8849f82c37c18a0acd0f2c6512c5e712391b33fc20"
+  },
+  {
+   "id": 11,
+   "project_id": "doe-coffee",
+   "milestone_id": "m2",
+   "source": "github",
+   "kind": "release",
+   "ref": "v0.2.0",
+   "raw": "{\"tag_name\":\"v0.2.0\",\"name\":\"Landing page and store\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/releases/tag/v0.2.0\",\"published_at\":\"2026-11-25T10:40:00Z\",\"prerelease\":false,\"author\":\"jane-doecoffee\"}",
+   "fetched_at": "2026-12-07T11:08:50.024Z",
+   "sha256": "824e3d069c832d5f506fc6bf35038bca175975a21b30ce72a6688e6c8623ce66",
+   "prev_hash": "ac3d6f381ca16d56079f4a8849f82c37c18a0acd0f2c6512c5e712391b33fc20",
+   "hash": "492f9bcdfd34c9c0a8e43034b977fe5fabeb4e9225dedd08fb52dbb9ed5d58ca"
+  },
+  {
+   "id": 12,
+   "project_id": "doe-coffee",
+   "milestone_id": "m1",
+   "source": "github",
+   "kind": "mirror",
+   "ref": "m1",
+   "raw": "{\"branch\":\"main\",\"head_sha\":\"e7f8a9b\",\"command\":\"git clone --mirror https://github.com/jane-doecoffee/doe-coffee-site.git\"}",
+   "fetched_at": "2026-12-07T11:08:50.024Z",
+   "sha256": "fc41fcab0b13a1d2b545e304bbe3dfc31fc6dc5b633701f8053a795b6d7769fc",
+   "prev_hash": "492f9bcdfd34c9c0a8e43034b977fe5fabeb4e9225dedd08fb52dbb9ed5d58ca",
+   "hash": "8a85caf84c9999320196990a0c6125c4b2f2d2082300b9bd9426e838c030638d"
+  },
+  {
+   "id": 13,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "gmail",
+   "kind": "email",
+   "ref": "demo-mail-5",
+   "raw": "{\"id\":\"demo-mail-5\",\"from\":\"you@jane-doecoffee.example\",\"to\":[\"jane@doecoffee.example\"],\"date\":\"2026-11-25T11:00:00Z\",\"subject\":\"M2 Landing page and store: ready for you\",\"body\":\"Hi Jane, the landing page and online store are merged to main (PR #2) and live on staging. Handover notes attached.\\nSam\",\"attachments\":[\"doe-coffee-landing-handover.pdf\"]}",
+   "fetched_at": "2026-12-07T11:08:50.060Z",
+   "sha256": "c43ac2c7dc6ff1c9ba650b0787bce803d60188109ef80e2976fa7a50def33016",
+   "prev_hash": "8a85caf84c9999320196990a0c6125c4b2f2d2082300b9bd9426e838c030638d",
+   "hash": "da37ebef1e181179c26ba415030d1a975aa097de8e3f53bd065e3b52515cd3ab"
+  },
+  {
+   "id": 14,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "calendar",
+   "kind": "event",
+   "ref": "demo-event-2",
+   "raw": "{\"id\":\"demo-event-2\",\"title\":\"M2 handover: landing page and store\",\"start\":\"2026-11-26T14:00:00Z\",\"end\":\"2026-11-26T14:45:00Z\",\"organizer\":\"you@jane-doecoffee.example\",\"attendees\":[{\"email\":\"you@jane-doecoffee.example\",\"response\":\"accepted\"},{\"email\":\"jane@doecoffee.example\",\"response\":\"accepted\"}],\"created\":\"2026-11-25T11:05:00Z\",\"updated\":\"2026-11-25T17:00:00Z\",\"link\":\"https://calendar.example/event/2\",\"attachments\":[],\"notes\":\"Walk Jane through the store admin and the order emails.\"}",
+   "fetched_at": "2026-12-07T11:08:50.060Z",
+   "sha256": "9f192385672c93cbbd5d8271aa636f0efbd6b466e7a196695d15f3f5fbc7e379",
+   "prev_hash": "da37ebef1e181179c26ba415030d1a975aa097de8e3f53bd065e3b52515cd3ab",
+   "hash": "67cf0f2503fe49d75cc920dd2b911ad483ace2a4fbf1abd6f6ff76cce884a13e"
+  },
+  {
+   "id": 15,
+   "project_id": "doe-coffee",
+   "milestone_id": "m2",
+   "source": "github",
+   "kind": "pull_request",
+   "ref": "#2",
+   "raw": "{\"number\":2,\"title\":\"M2 Landing page and store\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/pull/2\",\"state\":\"closed\",\"draft\":false,\"user\":\"jane-doecoffee\",\"author_association\":\"OWNER\",\"labels\":[\"M2 · Landing page and store\"],\"created_at\":\"2026-11-18T10:00:00Z\",\"closed_at\":\"2026-11-25T10:30:00Z\",\"merged_at\":\"2026-11-25T10:30:00Z\",\"merged_by\":\"jane-doecoffee\",\"reviews\":[{\"user\":\"client-2\",\"state\":\"APPROVED\",\"author_association\":\"COLLABORATOR\",\"submitted_at\":\"2026-11-26T15:30:00Z\",\"html_url\":\"https://github.com/jane-doecoffee/doe-coffee-site/pull/2#review-1\"}],\"merge_commit_sha\":\"e7f8a9b\",\"in_history\":true,\"reverted\":null}",
+   "fetched_at": "2026-12-07T11:08:50.074Z",
+   "sha256": "1081c52865860a533175650dd5f55b72fa7db00e8f296686e06719e0d47921f1",
+   "prev_hash": "67cf0f2503fe49d75cc920dd2b911ad483ace2a4fbf1abd6f6ff76cce884a13e",
+   "hash": "0ba1b6c7bd9b75babb52bc772727f3c5006512023ae39253117a3c62a75d080b"
+  },
+  {
+   "id": 16,
+   "project_id": "doe-coffee",
+   "milestone_id": "m2",
+   "source": "github",
+   "kind": "mirror",
+   "ref": "m2",
+   "raw": "{\"branch\":\"main\",\"head_sha\":\"e7f8a9b\",\"command\":\"git clone --mirror https://github.com/jane-doecoffee/doe-coffee-site.git\"}",
+   "fetched_at": "2026-12-07T11:08:50.074Z",
+   "sha256": "fc41fcab0b13a1d2b545e304bbe3dfc31fc6dc5b633701f8053a795b6d7769fc",
+   "prev_hash": "0ba1b6c7bd9b75babb52bc772727f3c5006512023ae39253117a3c62a75d080b",
+   "hash": "883dfbe1bf7f82314df8ec273b4e80a436ad0d5421a740072e203c5abe3d55c7"
+  },
+  {
+   "id": 17,
+   "project_id": "doe-coffee",
+   "milestone_id": null,
+   "source": "gmail",
+   "kind": "email",
+   "ref": "demo-mail-6",
+   "raw": "{\"id\":\"demo-mail-6\",\"from\":\"jane@doecoffee.example\",\"to\":[\"you@jane-doecoffee.example\"],\"date\":\"2026-11-26T15:40:00Z\",\"subject\":\"Re: M2 Landing page and store: ready for you\",\"body\":\"Approved, the store looks great. We already took two test orders. Thanks Sam!\\nJane\",\"attachments\":[]}",
+   "fetched_at": "2026-12-07T11:08:50.102Z",
+   "sha256": "e774d5cda8816e66bfcaa5d487f3176ba519cde3b8f11085685ccd01f1468218",
+   "prev_hash": "883dfbe1bf7f82314df8ec273b4e80a436ad0d5421a740072e203c5abe3d55c7",
+   "hash": "0000f49ab945f5b4c681ac279ae524d94ce61fc6dc536a96b11fe9f7bf763e88"
+  }
+ ]
+}

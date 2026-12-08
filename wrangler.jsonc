@@ -1,0 +1,8 @@
+// The hosted tour: static files only (built by scripts/build-tour.mts). Deploy with `npm run deploy:tour`.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clause",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./.tour-build/out", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "clause.vrun.in", "custom_domain": true }]
+}
