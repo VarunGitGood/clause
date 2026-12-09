@@ -2,13 +2,11 @@
 
 Clause keeps the receipts for freelance work. It collects proof while the work happens, so when a client disputes a PayPal payment, the case is already built.
 
+![Sync now on a project: new GitHub, Gmail and Calendar records land on the right milestone, and M2 moves to accepted](docs/demo.gif)
+
 **Live demo: [clause.vrun.in](https://clause.vrun.in)**, a guided tour of one dispute from contract to evidence sent. No account needed.
 
-| A project: milestones and their proof | A dispute: the verdict and the case file |
-|---|---|
-| ![The project page: three milestones and the Proof Map for M2](docs/screenshots/project.png) | ![The case page: the judge rules FIGHT, with the case file below](docs/screenshots/case.png) |
-
-Built for the [PayPal AI Hackathon](https://paypalaihackathon.devpost.com/).
+Built for the [PayPal AI Hackathon](https://paypalaihackathon.devpost.com/). It runs on the PayPal sandbox.
 
 ## How it works
 
@@ -18,7 +16,13 @@ Built for the [PayPal AI Hackathon](https://paypalaihackathon.devpost.com/).
 4. **Dispute.** Two AI lawyers argue the case and a judge rules fight, settle or refund.
 5. **You approve.** Code checks every citation, then sends the evidence to PayPal. Nothing is sent without you.
 
-Built with Next.js, PayPal's MCP server and REST API (sandbox), GitHub, Zapier MCP and Claude.
+| A project: milestones and their proof | A dispute: the verdict and the case file |
+|---|---|
+| ![The project page: three milestones and the Proof Map for M2](docs/screenshots/project.png) | ![The case page: the judge rules FIGHT, with the case file below](docs/screenshots/case.png) |
+
+## Built with
+
+Next.js 16 and TypeScript, Tailwind CSS, SQLite (encrypted at rest), PayPal's MCP server and REST API (sandbox), the GitHub API and MCP server, Zapier MCP for Gmail and Calendar, Claude through OpenRouter, and Cloudflare Workers for the hosted tour.
 
 ## Architecture
 
@@ -46,7 +50,9 @@ flowchart TD
 
 - Models only read. Code runs every search and every write.
 - Every citation must point to real evidence, and FIGHT needs the Proof Map.
-- Nothing reaches PayPal until you approve.
+- Nothing reaches PayPal until you approve, payment reminders included.
+- A client's approval counts only from their own email or the GitHub accounts you name as theirs.
+- The app answers only its own pages, and a PayPal webhook counts only with a verified signature.
 - Sandbox only. Snapshots can't be edited or deleted.
 
 More detail: [`docs/architecture.md`](docs/architecture.md).
